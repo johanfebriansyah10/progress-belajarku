@@ -275,3 +275,6 @@ console.log(data);
 - getItem(), setItem()
 getItem selalu mengambalikan string menjadi key ditemukan, meskipun data terlihat seperti array sebenarnya masih berupa string kalau ingin menjadikannya array lagi harus menggunakan JSON.parse
 
+
+## **23 - 29 November 2026**
+- Graduation day so i'm take a rest for a week
