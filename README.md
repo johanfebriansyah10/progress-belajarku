@@ -278,3 +278,7 @@ getItem selalu mengambalikan string menjadi key ditemukan, meskipun data terliha
 
 ## **23 - 29 November 2026**
 - Graduation day so i'm take a rest for a week
+
+
+## **30 November 2026**
+- Kita bermain main dengan tailwindcss dan membuat simple app which is so fun
