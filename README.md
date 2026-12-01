@@ -282,3 +282,8 @@ getItem selalu mengambalikan string menjadi key ditemukan, meskipun data terliha
 
 ## **30 November 2026**
 - Kita bermain main dengan tailwindcss dan membuat simple app which is so fun
+
+## **1 Desember 2026**
+- Hari ini membuat design sistem khusus Typhographi untuk tampilan web, IOS dan android sudah selesai lanjut ke tahap selanjutnya
+- Hari ini Belajar API handle dan membuat app weather app untuk melihat cuaca pada suatu kota
+- Lanjut Belajar tailwindcss
