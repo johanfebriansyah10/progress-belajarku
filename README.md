@@ -287,3 +287,6 @@ getItem selalu mengambalikan string menjadi key ditemukan, meskipun data terliha
 - Hari ini membuat design sistem khusus Typhographi untuk tampilan web, IOS dan android sudah selesai lanjut ke tahap selanjutnya
 - Hari ini Belajar API handle dan membuat app weather app untuk melihat cuaca pada suatu kota
 - Lanjut Belajar tailwindcss
+
+## **2 Desember 2026**
+- Hari ini membuat design sistem untuk button, semantic colors, loading, dan scoping variable agar style yang sudah digunakan hanya bisa digunakan pada component yang sesuai dengan fungsinya
