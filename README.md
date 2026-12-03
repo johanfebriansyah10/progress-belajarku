@@ -290,3 +290,6 @@ getItem selalu mengambalikan string menjadi key ditemukan, meskipun data terliha
 
 ## **2 Desember 2026**
 - Hari ini membuat design sistem untuk button, semantic colors, loading, dan scoping variable agar style yang sudah digunakan hanya bisa digunakan pada component yang sesuai dengan fungsinya
+
+## **3 Desember 2026**
+- Hari ini full buat component, button, group button, dan memulai bisnis risol
