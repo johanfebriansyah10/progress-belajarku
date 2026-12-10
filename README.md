@@ -293,3 +293,6 @@ getItem selalu mengambalikan string menjadi key ditemukan, meskipun data terliha
 
 ## **3 Desember 2026**
 - Hari ini full buat component, button, group button, dan memulai bisnis risol
+
+## **Dai one to be data analist**
+- this dai one interesting one
