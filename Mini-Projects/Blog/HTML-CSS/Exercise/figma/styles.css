@@ -1,0 +1,113 @@
+*,
+*::after,
+*::before {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	background-color: #232830;
+	font-family: "Poppins", sans-serif;
+}
+
+a {
+	color: white;
+	text-decoration: none;
+}
+
+header h2 {
+	font-size: 30px;
+	font-weight: 400;
+}
+
+ul {
+	list-style-type: none;
+}
+
+.container {
+	width: 100%;
+	max-width: 1200px;
+	margin: 0 auto;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding-inline: 12px;
+}
+
+.menu {
+	width: 100%;
+	gap: 20px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+main .container {
+	flex-direction: column;
+}
+
+figcaption {
+	font-size: 72px;
+	font-family: "Recursive", sans-serif;
+	font-style: italic;
+	font-weight: 400;
+	color: #ff7575;
+}
+
+.descripton {
+	font-size: 29px;
+	color: white;
+	font-weight: normal;
+}
+
+.divider div {
+	border-top: 1px solid rgb(98, 98, 98);
+}
+
+.divider article {
+	display: flex;
+	flex-direction: row;
+}
+
+.divider ul {
+	max-width: 1000px;
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+	flex-direction: row;
+	padding-block: 10px;
+	margin: 0 auto;
+}
+
+.divider ul li a {
+	font-size: 18px;
+	color: rgb(97, 97, 97);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    max-width: 900px;
+    margin: 0 auto;
+    gap: 24px;
+}
+
+.card {
+    margin-top: 20px;
+	background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.card img {
+	aspect-ratio: 16/9;
+	object-position: center;
+	width: 100%;
+    border-radius: 20px;
+}
+
+.details {
+    display: flex;
+    gap: 24px;
+}

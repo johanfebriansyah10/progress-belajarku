@@ -1,0 +1,13 @@
+
+
+.container {
+    /* box-sizing: border-box; ketika box-sizing di ubah menjadi border-box maka width konten akan dijumlah dengan padding, border, margin sehingga mencapai value dari property width, jika property width 100% dan terdapat max-width maka akan mengikuti lebar yang ditentukan di max-width */ 
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+img {
+    max-width: 200px;
+}
