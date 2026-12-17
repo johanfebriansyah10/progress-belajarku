@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jalur Kode: navbar, hero, dan kartu responsif</title>
+<meta name="claude:search" content="Halaman landing sederhana bernama Jalur Kode untuk belajar full-stack. Berisi navbar, hero dengan ilustrasi wireframe layout, dan enam kartu jalur belajar yang berubah jumlah kolom mengikuti lebar layar. Mirip contoh latihan flexbox dan CSS grid untuk pemula.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F1F6F5; --surface:#FFFFFF; --ink:#0F2A2E; --muted:#4A6366;
+  --accent:#0E7C86; --accent-ink:#FFFFFF; --tint:#D6ECEC; --line:#C9DBDA;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0C1819; --surface:#132425; --ink:#E4F0EF; --muted:#9BB5B7;
+    --accent:#4FC3CC; --accent-ink:#06282B; --tint:#1B3A3D; --line:#26454A;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0C1819; --surface:#132425; --ink:#E4F0EF; --muted:#9BB5B7;
+  --accent:#4FC3CC; --accent-ink:#06282B; --tint:#1B3A3D; --line:#26454A;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.6}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* Wadah utama: lebar maksimal + rata tengah */
+.wrap{max-width:1100px;margin-inline:auto;padding-inline:1rem}
+
+/* Tombol: flex untuk menengahkan teks, tinggi minimal 44px agar nyaman disentuh */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 1.25rem;border-radius:10px;font-weight:500;text-decoration:none;border:1.5px solid transparent}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-ghost{border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--accent)}
+
+/* NAVBAR (flexbox): logo kiri, menu tengah, tombol kanan.
+   Di layar kecil, menu turun ke baris kedua lewat flex-wrap + order */
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.25rem 1.5rem;padding-block:.75rem}
+.brand{font-size:1.3rem;font-weight:700;letter-spacing:-.02em;text-decoration:none}
+.links{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0;order:3;width:100%}
+.links a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--muted)}
+.links a:hover{color:var(--ink)}
+@media (min-width:700px){
+  .links{order:0;width:auto}
+}
+
+/* HERO (grid): 1 kolom di HP, 2 kolom di layar lebar */
+.hero{display:grid;gap:2rem;align-items:center;padding-block:2.5rem 3rem}
+@media (min-width:860px){
+  .hero{grid-template-columns:1.1fr .9fr;padding-block:4rem 4.5rem}
+}
+h1{margin:0;font-size:clamp(2.1rem,1.2rem + 4.5vw,3.6rem);line-height:1.08;letter-spacing:-.025em;max-width:16ch}
+.lead{margin:1.25rem 0 0;color:var(--muted);font-size:1.1rem;max-width:44ch}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+
+/* Ilustrasi: kerangka halaman digambar dengan grid-template-areas */
+.wire{display:grid;grid-template-columns:1fr 2fr;grid-template-rows:.6fr 2fr .5fr;grid-template-areas:"h h" "s m" "f f";gap:.6rem;width:100%;max-width:420px;aspect-ratio:4/3;justify-self:center}
+.wire div{display:flex;align-items:center;justify-content:center;border:1.5px solid var(--line);border-radius:8px;background:var(--tint);font-size:.85rem;color:var(--muted)}
+.wire .h{grid-area:h}.wire .s{grid-area:s}.wire .f{grid-area:f}
+.wire .m{grid-area:m;background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:500}
+
+/* KARTU (grid): jumlah kolom menyesuaikan lebar layar tanpa media query */
+.section-head{margin-bottom:1.25rem}
+h2{margin:0;font-size:clamp(1.5rem,1rem + 2vw,2rem);letter-spacing:-.02em}
+.section-head p{margin:.4rem 0 0;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;list-style:none;margin:0;padding:0 0 3.5rem}
+
+/* Isi kartu (flex kolom): tombol selalu menempel di dasar lewat margin-top:auto */
+.card{display:flex;flex-direction:column;gap:.75rem;padding:1.25rem;background:var(--surface);border:1px solid var(--line);border-radius:14px;transition:border-color .15s}
+.card:hover{border-color:var(--accent)}
+.card h3{margin:0;font-size:1.15rem}
+.card p{margin:0;color:var(--muted)}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.85rem}
+.tag{padding:.1rem .65rem;border-radius:999px;background:var(--tint)}
+.card .btn{margin-top:auto}
+@media (prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a class="brand" href="#">Jalur Kode</a>
+      <ul class="links">
+        <li><a href="#jalur">Jalur belajar</a></li>
+        <li><a href="#">Proyek</a></li>
+        <li><a href="#">Komunitas</a></li>
+      </ul>
+      <a class="btn btn-primary" href="#jalur">Mulai gratis</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Dari layout pertama sampai kerja pertama</h1>
+        <p class="lead">Jalur belajar full-stack untuk pemula. Setiap materi berakhir di proyek nyata yang bisa kamu tunjukkan ke recruiter.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#jalur">Lihat jalur belajar</a>
+          <a class="btn btn-ghost" href="#">Lihat proyek</a>
+        </div>
+      </div>
+      <div class="wire" role="img" aria-label="Wireframe halaman: header, sidebar, konten utama, dan footer">
+        <div class="h">header</div><div class="s">sidebar</div><div class="m">main</div><div class="f">footer</div>
+      </div>
+    </section>
+
+    <section id="jalur" aria-labelledby="judul-jalur">
+      <div class="section-head">
+        <h2 id="judul-jalur">Jalur belajar</h2>
+        <p>Enam langkah dari dasar web sampai proyek yang online.</p>
+      </div>
+      <ul class="cards">
+        <li class="card">
+          <div class="meta"><span class="tag">Pemula</span><span class="tag">1 minggu</span></div>
+          <h3>HTML semantik</h3>
+          <p>Susun halaman dengan tag yang bermakna: nav, main, section, dan footer.</p>
+          <a class="btn btn-ghost" href="#">Mulai belajar</a>
+        </li>
+        <li class="card">
+          <div class="meta"><span class="tag">Pemula</span><span class="tag">2 minggu</span></div>
+          <h3>CSS layout</h3>
+          <p>Kuasai flexbox dan grid untuk membuat tata letak yang rapi di HP, tablet, dan desktop.</p>
+          <a class="btn btn-ghost" href="#">Mulai belajar</a>
+        </li>
+        <li class="card">
+          <div class="meta"><span class="tag">Pemula</span><span class="tag">4 minggu</span></div>
+          <h3>JavaScript dasar</h3>
+          <p>Variabel, fungsi, array, object, dan DOM lewat latihan kecil yang langsung bisa dicoba di browser, lengkap dengan async dan fetch.</p>
+          <a class="btn btn-ghost" href="#">Mulai belajar</a>
+        </li>
+        <li class="card">
+          <div class="meta"><span class="tag">Pemula</span><span class="tag">1 minggu</span></div>
+          <h3>Git dan GitHub</h3>
+          <p>Simpan riwayat kode, kerja di branch, lalu kirim proyekmu ke GitHub.</p>
+          <a class="btn btn-ghost" href="#">Mulai belajar</a>
+        </li>
+        <li class="card">
+          <div class="meta"><span class="tag">Menengah</span><span class="tag">4 minggu</span></div>
+          <h3>React</h3>
+          <p>Bangun antarmuka dari komponen kecil yang bisa dipakai ulang.</p>
+          <a class="btn btn-ghost" href="#">Mulai belajar</a>
+        </li>
+        <li class="card">
+          <div class="meta"><span class="tag">Menengah</span><span class="tag">1 minggu</span></div>
+          <h3>Deploy ke internet</h3>
+          <p>Publikasikan proyekmu dan bagikan link-nya ke recruiter.</p>
+          <a class="btn btn-ghost" href="#">Mulai belajar</a>
+        </li>
+      </ul>
+    </section>
+  </main>
+</div>
+</body>
+</html>

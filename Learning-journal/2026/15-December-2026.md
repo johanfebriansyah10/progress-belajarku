@@ -4,7 +4,7 @@
 
 ---
 
-## December 14, 2026
+## December 15, 2026
 
 ### Understanding CSS Box Sizing
 
