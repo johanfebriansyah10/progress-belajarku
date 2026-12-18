@@ -1,0 +1,77 @@
+/* =================================
+   BASE STYLE (MOBILE FIRST)
+   Mobile: 320px - 599px
+================================= */
+
+body {
+	font-size: 14px;
+}
+
+.container {
+	width: 100%;
+	padding: 16px;
+}
+
+.cards {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 16px;
+}
+
+/* =================================
+   SMALL TABLET
+   600px ke atas
+================================= */
+
+@media (min-width: 600px) {
+	.container {
+		max-width: 720px;
+		margin: 0 auto;
+	}
+
+	.cards {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+/* =================================
+   TABLET / SMALL LAPTOP
+   768px ke atas
+================================= */
+
+@media (min-width: 768px) {
+	.container {
+		max-width: 960px;
+	}
+
+	.cards {
+		gap: 20px;
+	}
+}
+
+/* =================================
+   DESKTOP
+   1024px ke atas
+================================= */
+
+@media (min-width: 1024px) {
+	.container {
+		max-width: 1200px;
+	}
+
+	.cards {
+		grid-template-columns: repeat(3, 1fr);
+		gap: 24px;
+	}
+}
+
+/* =================================
+   LARGE DESKTOP
+   1280px ke atas
+================================= */
+
+@media (min-width: 1280px) {
+	.container {
+		max-width: 1200px;
+	}
+}
