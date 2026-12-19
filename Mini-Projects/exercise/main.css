@@ -1,0 +1,16 @@
+.wrap {
+    width: 200px;
+    min-width: 0;
+    background-color: red;
+    display: flex;
+    gap: 24px;
+    /* overflow: scroll; */
+}
+
+.wrap div {
+    /* flex-basis: 1;
+    flex-shrink: 1; */
+    width: 800px;
+    background-color: blue;
+    height: 200px;
+}
