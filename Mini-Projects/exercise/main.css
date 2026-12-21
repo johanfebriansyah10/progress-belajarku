@@ -1,16 +1,35 @@
 .wrap {
-    width: 200px;
-    min-width: 0;
-    background-color: red;
-    display: flex;
-    gap: 24px;
-    /* overflow: scroll; */
+	width: 200px;
+	min-width: 0;
+	background-color: red;
+	display: flex;
+	gap: 24px;
+	/* overflow: scroll; */
 }
 
 .wrap div {
-    /* flex-basis: 1;
+	/* flex-basis: 1;
     flex-shrink: 1; */
-    width: 800px;
-    background-color: blue;
-    height: 200px;
+	width: 800px;
+	background-color: blue;
+	height: 200px;
+}
+
+.box {
+	background-color: red;
+}
+
+.rem p {
+	font-size: 2rem;
+}
+.em p {
+	font-size: 2em;
+}
+
+.percent p {
+	font-size: 20%;
+}
+
+.ch p {
+	font-size: 10ch;
 }
