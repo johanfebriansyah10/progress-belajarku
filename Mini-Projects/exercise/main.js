@@ -1,0 +1,12 @@
+const rem = document.querySelector('.box p');
+const remWidth = getComputedStyle(rem).fontSize;
+const em = document.querySelector('.em p')
+const percent = document.querySelector('.percent p')
+const ch = document.querySelector('.ch p')
+const percentWidth = getComputedStyle(percent).fontSize;
+const chWidth = getComputedStyle(ch).fontSize;
+const emWidth = getComputedStyle(em).fontSize;
+rem.innerText = `Lebar dari text ini adalah ${remWidth}`;
+em.innerHTML = `<i>Lebar dari text ini adalah ${emWidth}</i>`
+percent.innerText = `Lebar dari text ini adalah ${percentWidth}`
+ch.innerText = `Lebar dari text ini adalah ${chWidth}`
