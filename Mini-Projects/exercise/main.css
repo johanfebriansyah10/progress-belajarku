@@ -26,10 +26,18 @@
 	font-size: 2em;
 }
 
-.percent p {
-	font-size: 20%;
+.percent > p {
+	font-size: 100%;
+}
+
+.em {
+    width: 840px;
+}
+
+.percent {
+    width: 500px;
 }
 
 .ch p {
-	font-size: 10ch;
+	font-size: 2ch;
 }
