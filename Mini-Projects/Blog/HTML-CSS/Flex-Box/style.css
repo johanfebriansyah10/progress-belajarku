@@ -1,0 +1,435 @@
+/* ==============================
+   THEME: LIGHT (default)
+   ============================== */
+:root {
+	color-scheme: light dark;
+
+	--color-primary: #059669;
+	--color-primary-hover: #047857;
+	--color-secondary: #a21fd1;
+	--color-accent: #e6005f;
+
+	--color-bg: #f8fafc;
+	--color-surface: #ffffff;
+	--color-surface-hover: #f1f5f9;
+	--color-overlay: rgb(15 23 42 / 50%);
+
+	--color-text: #0f172a;
+	--color-text-muted: #475569;
+	--color-text-inverse: #f8fafc;
+
+	--color-border: rgb(15 23 42 / 12%);
+	--color-success: #16a34a;
+	--color-warning: #d97706;
+	--color-danger: #dc2626;
+
+	--shadow-sm: 0 1px 3px rgb(15 23 42 / 8%);
+	--shadow-md: 0 4px 12px rgb(15 23 42 / 10%);
+	--shadow-lg: 0 12px 32px rgb(15 23 42 / 14%);
+	--shadow-focus: 0 0 0 3px rgb(5 150 105 / 30%);
+	padding-top: env(safe-area-inset-top, 0px);
+	padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* ==============================
+   THEME: DARK (ikut preferensi sistem)
+   Tidak aktif jika user memilih light manual
+   ============================== */
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme="light"]) {
+		color-scheme: dark;
+
+		--color-primary: #10b981;
+		--color-primary-hover: #059669;
+		--color-secondary: #bf38ec;
+		--color-accent: #ff006e;
+
+		--color-bg: #0b1220;
+		--color-surface: #111c30;
+		--color-surface-hover: #1a2942;
+		--color-overlay: rgb(0 0 0 / 50%);
+
+		--color-text: #f8fafc;
+		--color-text-muted: #a8b3c7;
+		--color-text-inverse: #0b1220;
+
+		--color-border: rgb(255 255 255 / 10%);
+		--color-success: #22c55e;
+		--color-warning: #f59e0b;
+		--color-danger: #ef4444;
+
+		--shadow-sm: 0 1px 3px rgb(0 0 0 / 10%);
+		--shadow-md: 0 4px 12px rgb(0 0 0 / 15%);
+		--shadow-lg: 0 12px 32px rgb(0 0 0 / 20%);
+		--shadow-focus: 0 0 0 3px rgb(16 185 129 / 30%);
+	}
+}
+
+/* ==============================
+   THEME: DARK (manual via toggle)
+   <html data-theme="dark">
+   ============================== */
+:root[data-theme="dark"] {
+	color-scheme: dark;
+
+	--color-primary: #10b981;
+	--color-primary-hover: #059669;
+	--color-secondary: #bf38ec;
+	--color-accent: #ff006e;
+
+	--color-bg: #0b1220;
+	--color-surface: #111c30;
+	--color-surface-hover: #1a2942;
+	--color-overlay: rgb(0 0 0 / 50%);
+
+	--color-text: #f8fafc;
+	--color-text-muted: #a8b3c7;
+	--color-text-inverse: #0b1220;
+
+	--color-border: rgb(255 255 255 / 10%);
+	--color-success: #22c55e;
+	--color-warning: #f59e0b;
+	--color-danger: #ef4444;
+
+	--shadow-sm: 0 1px 3px rgb(0 0 0 / 10%);
+	--shadow-md: 0 4px 12px rgb(0 0 0 / 15%);
+	--shadow-lg: 0 12px 32px rgb(0 0 0 / 20%);
+	--shadow-focus: 0 0 0 3px rgb(16 185 129 / 30%);
+}
+
+/* ==============================
+   THEME: LIGHT (manual via toggle)
+   <html data-theme="light"> memakai nilai default :root
+   ============================== */
+
+:root {
+	/* ==============================
+     TYPOGRAPHY
+     ============================== */
+	--font-family-base: "Inter", system-ui, sans-serif;
+	--font-family-heading: "Inter", system-ui, sans-serif;
+
+	--font-size-xs: 0.75rem;
+	--font-size-sm: 0.875rem;
+	--font-size-base: 1rem;
+	--font-size-lg: 1.125rem;
+	--font-size-xl: 1.25rem;
+	--font-size-2xl: 1.5rem;
+	--font-size-3xl: 2rem;
+	--font-size-4xl: 3rem;
+
+	--font-weight-normal: 400;
+	--font-weight-medium: 500;
+	--font-weight-semibold: 600;
+	--font-weight-bold: 700;
+
+	--line-height-tight: 1.2;
+	--line-height-base: 1.6;
+	--line-height-relaxed: 1.8;
+
+	/* ==============================
+     SPACING
+     ============================== */
+	--space-1: 0.25rem;
+	--space-2: 0.5rem;
+	--space-3: 0.75rem;
+	--space-4: 1rem;
+	--space-5: 1.25rem;
+	--space-6: 1.5rem;
+	--space-8: 2rem;
+	--space-10: 2.5rem;
+	--space-12: 3rem;
+	--space-16: 4rem;
+	--space-20: 5rem;
+
+	/* ==============================
+     LAYOUT
+     ============================== */
+	--container-width: 1200px;
+	--container-padding: 1.5rem;
+	--navbar-height: 76px;
+	--navbar-radius: 18px;
+
+	/* ==============================
+     BORDER RADIUS
+     ============================== */
+	--radius-sm: 0.375rem;
+	--radius-md: 0.75rem;
+	--radius-lg: 1rem;
+	--radius-xl: 1.25rem;
+	--radius-full: 9999px;
+
+	/* ==============================
+     TRANSITIONS
+     ============================== */
+	--duration-fast: 180ms;
+	--duration-normal: 300ms;
+	--duration-slow: 500ms;
+
+	--ease-standard: ease;
+	--ease-smooth: cubic-bezier(0.2, 0.8, 0.2, 1);
+	--ease-out: cubic-bezier(0, 0, 0.2, 1);
+
+	--transition-fast: 180ms ease;
+	--transition-smooth: 320ms cubic-bezier(0.2, 0.8, 0.2, 1);
+
+	/* ==============================
+     Z-INDEX
+     ============================== */
+	--z-dropdown: 100;
+	--z-sticky: 200;
+	--z-fixed: 300;
+	--z-modal-backdrop: 400;
+	--z-modal: 500;
+	--z-tooltip: 600;
+
+	/* ==============================
+     ACCESSIBILITY
+     ============================== */
+	--focus-outline: 2px solid var(--color-primary);
+	--focus-outline-offset: 3px;
+}
+body {
+	line-height: var(--line-height-base);
+}
+
+.container {
+	width: min(100% - 2rem, var(--container-width));
+	margin-inline: auto;
+}
+
+.sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+:focus-visible {
+	outline: var(--focus-outline);
+	outline-offset: var(--focus-outline-offset);
+}
+
+.skip-link {
+	position: fixed;
+	top: var(--space-2);
+	left: var(--space-2);
+	z-index: var(--z-tooltip);
+	padding: var(--space-2) var(--space-4);
+	background: var(--color-surface);
+	border-radius: var(--radius-sm);
+	transform: translateY(-200%);
+}
+.skip-link:focus {
+	transform: none;
+}
+
+/* Header: bar promo ikut tergulung, bar utama tetap menempel */
+.site-header {
+	--top-bar-height: 2.5rem;
+	position: sticky;
+	top: calc(-1 * var(--top-bar-height));
+	z-index: var(--z-sticky);
+	background: var(--color-surface);
+	border-bottom: 1px solid var(--color-border);
+}
+
+.top-bar {
+	font-size: var(--font-size-xs);
+	background: var(--color-bg);
+}
+
+.top-bar__inner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	height: var(--top-bar-height);
+}
+
+.app-promo {
+	font-weight: var(--font-weight-medium);
+}
+
+.utility-nav ul {
+	display: flex;
+}
+.utility-nav li + li {
+	border-left: 1px solid var(--color-border);
+}
+.utility-nav a {
+	display: block;
+	padding: var(--space-1) var(--space-3);
+	color: var(--color-text-muted);
+}
+.utility-nav a:hover,
+.app-promo:hover {
+	color: var(--color-primary);
+}
+
+/* Mobile dulu */
+.main-bar {
+	display: grid;
+	grid-template-columns: auto 1fr auto;
+	grid-template-areas:
+		"toggle brand actions"
+		"search search search";
+	align-items: center;
+	gap: var(--space-2) var(--space-3);
+	padding-block: var(--space-3);
+}
+
+.brand {
+	grid-area: brand;
+	justify-self: start;
+}
+.brand img {
+	display: block;
+	height: 2.75rem;
+	width: auto;
+	max-width: 100%;
+	object-fit: contain;
+}
+
+.menu-toggle {
+	grid-area: toggle;
+	display: none;
+	width: 2.75rem;
+	height: 2.75rem;
+	background: none;
+	border: 0;
+	color: inherit;
+	font-size: var(--font-size-xl);
+	cursor: pointer;
+}
+
+.search {
+	grid-area: search;
+	display: block;
+}
+.search form {
+	display: flex;
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-full);
+	background: var(--color-bg);
+	transition: box-shadow var(--transition-fast);
+}
+.search form:focus-within {
+	border-color: var(--color-primary);
+	box-shadow: var(--shadow-focus);
+}
+.search input {
+	flex: 1;
+	min-width: 0;
+	padding: var(--space-3) var(--space-4);
+	background: none;
+	border: 0;
+	outline: 0;
+	font: inherit;
+	color: inherit;
+}
+.search button {
+	width: 3rem;
+	border: 0;
+	border-radius: var(--radius-full);
+	background: none;
+	color: var(--color-primary);
+	cursor: pointer;
+}
+
+.actions {
+	grid-area: actions;
+	display: flex;
+	gap: var(--space-2);
+}
+
+.btn {
+	display: inline-flex;
+	align-items: center;
+	min-height: 2.5rem;
+	padding-inline: var(--space-4);
+	border: 1px solid light-dark(#047857, #10b981);
+	border-radius: var(--radius-full);
+	font-size: var(--font-size-sm);
+	font-weight: var(--font-weight-semibold);
+}
+.btn--ghost {
+	color: light-dark(#047857, #10b981);
+}
+.btn--solid {
+	background: light-dark(#047857, #10b981);
+	color: var(--color-text-inverse);
+}
+.btn:hover {
+	box-shadow: var(--shadow-md);
+}
+
+@media (max-width: 47.99rem) {
+	.app-promo {
+		margin-inline: auto;
+	}
+
+	/* Tanpa JavaScript, menu tetap terlihat */
+	html:not(.js) .top-bar__inner {
+		height: auto;
+		flex-wrap: wrap;
+	}
+
+	.js .menu-toggle {
+		display: block;
+	}
+	.js .utility-nav {
+		display: none;
+		position: absolute;
+		inset: 100% 0 auto;
+		padding: var(--space-2) var(--space-4);
+		background: var(--color-surface);
+		box-shadow: var(--shadow-lg);
+		font-size: var(--font-size-base);
+	}
+	.js .utility-nav.is-open {
+		display: block;
+	}
+	.utility-nav ul {
+		flex-direction: column;
+	}
+	.utility-nav li + li {
+		border-left: 0;
+		border-top: 1px solid var(--color-border);
+	}
+	.utility-nav a {
+		padding-block: var(--space-3);
+	}
+}
+
+@media (max-width: 22.5rem) {
+	.btn--ghost {
+		display: none;
+	}
+}
+
+@media (min-width: 48rem) {
+	.main-bar {
+		grid-template-columns: auto minmax(0, 1fr) auto;
+		grid-template-areas: "brand search actions";
+		gap: var(--space-8);
+	}
+	.brand img {
+		height: 3.5rem;
+	}
+	.search {
+		width: 100%;
+		max-width: 40rem;
+		justify-self: center;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+	* {
+		transition: none !important;
+	}
+}
