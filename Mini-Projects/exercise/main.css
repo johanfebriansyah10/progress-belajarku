@@ -30,14 +30,16 @@
 	font-size: 100%;
 }
 
-.em {
-    width: 840px;
-}
-
-.percent {
-    width: 500px;
-}
-
 .ch p {
 	font-size: 2ch;
+}
+
+.unit-relative {
+	width: min(100%);
+	background-color: blue;
+	overflow: hidden;
+}
+
+.unit-relative h1 {
+	font-size: clamp(2.1rem, 1.2rem + 4.5vw, 3.1rem);
 }
