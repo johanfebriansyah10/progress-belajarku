@@ -120,7 +120,7 @@
 	--font-size-lg: 2.5rem;
 	--font-size-xl: 3.5rem;
 
-	--font-size-body: var(--font-size-sm);
+	--font-size-body: var(--font-size-sm); 
 	--font-size-primary-heading: var(--font-size-lg);
 	--font-size-secondary-heading: var(--font-size-semimedium);
 	--font-size-nav: var(--font-size-base);
