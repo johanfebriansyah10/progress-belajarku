@@ -38,21 +38,50 @@
 		<title>fem-manage-landing-page</title>
 	</head>
 	<body>
-		<header class="header-primary">
+		<header class="primary-header">
 			<div class="container">
-				<a href="" class="brand">
-					<img src="src/assets/images/logo.svg" alt="brand logo" />
-				</a>
-				<nav class="primary-navigation">
-					<ul aria-label="Primary" class="nav-list" role="list">
-						<li><a href="">Pricing</a></li>
-						<li><a href="">Produk</a></li>
-						<li><a href="">About us</a></li>
-						<li><a href="">Career</a></li>
-						<li><a href="">Community</a></li>
-					</ul>
-				</nav>
-				<button class="button">Get Started</button>
+				<div class="nav-wrapper">
+					<a href="" class="brand">
+						<img
+							src="src/assets/images/logo.svg"
+							alt="brand logo"
+						/>
+					</a>
+					<button
+						aria-controls="primary-navigation"
+						class="mobile-nav-button"
+						style="display: none"
+					>
+						<img
+							src="src/assets/images/icon-hamburger.svg"
+							alt=""
+							aria-hidden="true"
+							class="icon-hamburger"
+						/>
+						<img
+							src="src/assets/images/icon-close.svg"
+							alt=""
+							aria-hidden="true"
+							class="icon-close"
+						/>
+						<span class="visually-hidden">menu</span>
+					</button>
+					<nav class="primary-navigation">
+						<ul
+							aria-label="Primary"
+							class="nav-list"
+							role="list"
+							id="primary-navigation"
+						>
+							<li><a href="">Pricing</a></li>
+							<li><a href="">Produk</a></li>
+							<li><a href="">About us</a></li>
+							<li><a href="">Career</a></li>
+							<li><a href="">Community</a></li>
+						</ul>
+					</nav>
+					<button class="button">Get Started</button>
+				</div>
 			</div>
 		</header>
 
@@ -140,7 +169,9 @@
 			</section>
 
 			<section class="carousel | padding-block-700">
-				<h2 class="fs-secondary-heading font-bold">What they've said</h2>
+				<h2 class="fs-secondary-heading font-bold">
+					What they've said
+				</h2>
 				<!-- carousel here -->
 				<button class="button">Get started</button>
 			</section>

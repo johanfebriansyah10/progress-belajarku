@@ -241,6 +241,10 @@ a:not([class]) {
 	text-decoration-skip-ink: auto;
 }
 
+a {
+	text-decoration: none;
+}
+
 /* Make images easier to work with */
 img,
 picture,
@@ -353,6 +357,18 @@ svg {
 	padding-block: var(--space-12);
 }
 
+.visually-hidden {
+	position: absolute;
+	border: 0 !important;
+	clip-path: inset(50%) !important;
+	height: 1px !important;
+	margin: -1px !important;
+	overflow: hidden !important;
+	padding: 0 !important;
+	width: 1px !important;
+	white-space: nowrap !important;
+}
+
 body {
 	font-family: var(--ff-body);
 	font-size: var(--font-size-body);
@@ -386,17 +402,19 @@ body {
 	line-height: 1;
 }
 
-.button[data-type="inverted"]{
+.button[data-type="inverted"] {
 	background-color: var(--color-bg);
 	color: var(--color-primary-hover);
 }
 
-.button[data-type="inverted"]:hover, .button[data-type="inverted"]:focus-visible {
+.button[data-type="inverted"]:hover,
+.button[data-type="inverted"]:focus-visible {
 	background-color: var(--color-bg);
 	color: var(--color-primary-darker);
 }
 
-.button:hover, .button:focus-within {
+.button:hover,
+.button:focus-within {
 	background-color: var(--color-primary-hover);
 }
 
@@ -405,4 +423,35 @@ body {
 		grid-auto-flow: column;
 		grid-auto-columns: 1fr;
 	}
+}
+
+.primary-header {
+	margin-top: var(--space-8);
+}
+
+.mobile-nav-button {
+	background: transparent;
+	border: 0;
+	padding: 0.5em;
+	cursor: pointer;
+}
+
+.mobile-nav-button .icon-close {
+	display: none;
+}
+
+.nav-wrapper {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.nav-list {
+	display: flex;
+	gap: var(--space-6);
+}
+
+.nav-list a {
+	color: var(--color-text-dark);
+	font-weight: var(--font-weight-semibold);
 }
